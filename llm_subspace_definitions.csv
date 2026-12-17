@@ -1,0 +1,31 @@
+subspace,subspace_name,feature
+0,Transport & URL Identity,SSLfinal_State
+0,Transport & URL Identity,HTTPS_token
+0,Transport & URL Identity,having_IP_Address
+0,Transport & URL Identity,Prefix_Suffix
+0,Transport & URL Identity,having_At_Symbol
+0,Transport & URL Identity,double_slash_redirecting
+0,Transport & URL Identity,Shortining_Service
+0,Transport & URL Identity,port
+1,Page Structure & Content Links,URL_of_Anchor
+1,Page Structure & Content Links,Links_in_tags
+1,Page Structure & Content Links,Request_URL
+1,Page Structure & Content Links,URL_Length
+1,Page Structure & Content Links,having_Sub_Domain
+1,Page Structure & Content Links,Favicon
+1,Page Structure & Content Links,Iframe
+2,External Reputation & Domain Trust,web_traffic
+2,External Reputation & Domain Trust,Page_Rank
+2,External Reputation & Domain Trust,Google_Index
+2,External Reputation & Domain Trust,age_of_domain
+2,External Reputation & Domain Trust,DNSRecord
+2,External Reputation & Domain Trust,Domain_registeration_length
+2,External Reputation & Domain Trust,Links_pointing_to_page
+3,Behavioral & Submission Exploitation,SFH
+3,Behavioral & Submission Exploitation,Abnormal_URL
+3,Behavioral & Submission Exploitation,Submitting_to_email
+3,Behavioral & Submission Exploitation,Statistical_report
+3,Behavioral & Submission Exploitation,Redirect
+3,Behavioral & Submission Exploitation,on_mouseover
+3,Behavioral & Submission Exploitation,RightClick
+3,Behavioral & Submission Exploitation,popUpWidnow

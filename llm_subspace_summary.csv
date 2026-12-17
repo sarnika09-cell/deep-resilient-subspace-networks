@@ -1,0 +1,5 @@
+subspace,subspace_name,n_features,mean_abs_corr_within
+0,Transport & URL Identity,8,0.18559178899638326
+1,Page Structure & Content Links,7,0.09957687034471305
+2,External Reputation & Domain Trust,7,0.07563668228682645
+3,Behavioral & Submission Exploitation,8,0.1996547954337727
